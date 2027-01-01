@@ -29,16 +29,16 @@
     --psl-radius-md: 10px;
     --psl-radius-lg: 14px;
 
-    /* Tipografi Ramah Lansia (min 16px) */
-    --psl-font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-    --psl-font-display: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    /* Tipografi Resmi Tahap 3: Heading Cormorant Garamond, Body Inter (ramah lansia >= 16px) */
+    --psl-font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --psl-font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
 
     /* Override Bootstrap variabel utama */
     --bs-body-bg: var(--psl-ivory);
     --bs-body-color: var(--psl-charcoal);
     --bs-body-font-family: var(--psl-font-sans);
     --bs-body-font-size: 1rem;
-    --bs-body-line-height: 1.6;
+    --bs-body-line-height: 1.65;
     --bs-border-color: var(--psl-border-soft);
     --bs-link-color: var(--psl-crimson);
     --bs-link-hover-color: #5C0E14;
@@ -55,6 +55,74 @@ body {
     color: var(--psl-charcoal);
     font-family: var(--psl-font-sans);
     min-height: 100vh;
+}
+
+h1, h2, h3, .psl-display-font {
+    font-family: var(--psl-font-display);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+.dropdown-menu.psl-dropdown {
+    background-color: var(--psl-surface);
+    border: var(--psl-outline);
+    border-radius: var(--psl-radius-sm);
+    box-shadow: var(--psl-shadow-sm);
+    padding: 0.4rem;
+    min-width: 240px;
+}
+
+.dropdown-menu.psl-dropdown .dropdown-item {
+    border-radius: 4px;
+    padding: 0.5rem 0.75rem;
+    font-weight: 500;
+    color: var(--psl-charcoal);
+}
+
+.dropdown-menu.psl-dropdown .dropdown-item:hover,
+.dropdown-menu.psl-dropdown .dropdown-item:focus {
+    background-color: var(--psl-gold);
+    color: var(--psl-charcoal);
+}
+
+.psl-quick-tile {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    background-color: var(--psl-surface);
+    border: var(--psl-outline);
+    border-radius: var(--psl-radius-md);
+    box-shadow: var(--psl-shadow-sm);
+    padding: 0.9rem 1rem;
+    text-decoration: none;
+    color: var(--psl-charcoal);
+    font-weight: 700;
+    min-height: 64px;
+    transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
+}
+
+.psl-quick-tile:hover {
+    background-color: #FFFDF8;
+    color: var(--psl-crimson);
+    transform: translate(-1px, -1px);
+    box-shadow: var(--psl-shadow-md);
+}
+
+.psl-hero-frame {
+    background: linear-gradient(135deg, #22296B 0%, #7C131B 55%, #B87B14 100%);
+    border: var(--psl-outline-strong);
+    border-radius: var(--psl-radius-lg);
+    box-shadow: var(--psl-shadow-md);
+    padding: 1.5rem;
+    color: var(--psl-ivory);
+}
+
+.psl-map-frame {
+    background-color: #FFFFFF;
+    border: var(--psl-outline-strong);
+    border-radius: var(--psl-radius-md);
+    box-shadow: var(--psl-shadow-md);
+    overflow: hidden;
 }
 
 :focus-visible {
