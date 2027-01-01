@@ -42,11 +42,15 @@ class DocumentStorageService
         $cleanFolder = trim(str_replace(['..', '\\'], '', $folder), '/');
         $path = $cleanFolder.'/'.$safeName;
 
-        Storage::disk('local')->putFileAs($cleanFolder, $file, $safeName);
+        $disk = config('filesystems.disks.supabase_private.endpoint') && env('FILESYSTEM_DISK_PRIVATE') === 'supabase_private'
+            ? 'supabase_private'
+            : (env('FILESYSTEM_DISK_PRIVATE', 'local'));
+
+        Storage::disk($disk)->putFileAs($cleanFolder, $file, $safeName, 'private');
 
         return [
             'original_name' => basename($file->getClientOriginalName()),
-            'storage_disk' => 'local',
+            'storage_disk' => $disk,
             'storage_path' => $path,
             'mime_type' => $mime,
             'file_size' => $file->getSize(),
@@ -68,10 +72,14 @@ class DocumentStorageService
         $cleanFolder = trim(str_replace(['..', '\\'], '', $folder), '/');
         $path = $cleanFolder.'/'.$safeName;
 
-        Storage::disk('public')->putFileAs($cleanFolder, $file, $safeName);
+        $disk = config('filesystems.disks.supabase_public.endpoint') && env('FILESYSTEM_DISK_PUBLIC') === 'supabase_public'
+            ? 'supabase_public'
+            : (env('FILESYSTEM_DISK_PUBLIC', 'public'));
+
+        Storage::disk($disk)->putFileAs($cleanFolder, $file, $safeName, 'public');
 
         return [
-            'storage_disk' => 'public',
+            'storage_disk' => $disk,
             'storage_path' => $path,
             'mime_type' => $mime,
             'file_size' => $file->getSize(),
@@ -84,5 +92,16 @@ class DocumentStorageService
         abort_unless(Storage::disk($disk)->exists($path), 404, 'Berkas tidak ditemukan.');
 
         return Storage::disk($disk)->download($path, basename($downloadName));
+    }
+
+    /**
+     * Hasilkan Signed URL sementara (short-lived) untuk bucket privat S3/Supabase Storage.
+     */
+    public function temporarySignedUrl(string $disk, string $path, int $ttlSeconds = 300): string
+    {
+        abort_unless(! str_contains($path, '..'), 400, 'Path berkas tidak valid.');
+        $ttl = max(30, min($ttlSeconds, 3600));
+
+        return Storage::disk($disk)->temporaryUrl($path, now()->addSeconds($ttl));
     }
 }
