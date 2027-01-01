@@ -30,8 +30,8 @@ class AuthAndRbacFoundationTest extends TestCase
         $response->assertOk();
         $response->assertSee('Paroki Santo Lusiano');
         $response->assertSee('DATA MENUNGGU KONFIRMASI');
-        $response->assertSee('Stasi St. Margaretha');
-        $response->assertSee('St. Ignatius Loyola');
+        $response->assertSee('Direktori Wilayah Paroki');
+        $response->assertSee('Jadwal Misa');
     }
 
     public function test_guest_cannot_access_dashboard(): void
