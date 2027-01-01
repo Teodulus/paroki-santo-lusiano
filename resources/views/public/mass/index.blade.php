@@ -54,10 +54,28 @@
         <div class="col-lg-8">
             <div class="psl-card mb-4">
                 <h2 class="h3 mb-3">Daftar Jadwal Terkonfirmasi</h2>
-                <x-public.unverified-notice
-                    label="DATA JADWAL MENUNGGU KONFIRMASI"
-                    message="Belum ada jadwal Misa atau rotasi imam resmi yang disahkan untuk dipublikasikan. Informasi jadwal dapat berubah; silakan periksa pengumuman resmi terbaru."
-                />
+                @if ($schedules->isNotEmpty())
+                    <div class="table-responsive">
+                        <table class="table align-middle mb-0">
+                            <thead><tr><th>Tanggal</th><th>Jam (WIB)</th><th>Lokasi</th><th>Jenis</th></tr></thead>
+                            <tbody>
+                                @foreach ($schedules as $s)
+                                    <tr>
+                                        <td>{{ $s->schedule_date }} ({{ $s->day_name }})</td>
+                                        <td class="fw-bold">{{ $s->start_time }}–{{ $s->end_time }}</td>
+                                        <td>{{ $s->location_name }}</td>
+                                        <td>{{ $s->type_name }} ({{ strtoupper($s->language) }})</td>
+                                    </tr>
+                                @endforeach
+                            </tbody>
+                        </table>
+                    </div>
+                @else
+                    <x-public.unverified-notice
+                        label="DATA JADWAL MENUNGGU KONFIRMASI"
+                        message="Belum ada jadwal Misa atau rotasi imam resmi yang disahkan untuk dipublikasikan. Informasi jadwal dapat berubah; silakan periksa pengumuman resmi terbaru."
+                    />
+                @endif
             </div>
 
             <div class="psl-card">

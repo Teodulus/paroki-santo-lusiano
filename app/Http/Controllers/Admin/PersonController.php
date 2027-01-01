@@ -146,8 +146,9 @@ class PersonController extends Controller
         return view('admin.people.show', compact('person'));
     }
 
-    public function edit(Person $person): View
+    public function edit(Request $request, Person $person): View
     {
+        $this->authorizePersonRead($request, $person);
         $person->load(['currentAddress', 'contacts']);
         $lingkungan = Lingkungan::with('wilayah')->orderBy('number')->get();
 
@@ -156,6 +157,7 @@ class PersonController extends Controller
 
     public function update(Request $request, Person $person): RedirectResponse
     {
+        $this->authorizePersonRead($request, $person);
         $data = $request->validate([
             'full_name' => ['required', 'string', 'max:200'],
             'gender' => ['nullable', 'in:L,P'],
@@ -186,6 +188,7 @@ class PersonController extends Controller
 
     public function deactivate(Request $request, Person $person): RedirectResponse
     {
+        $this->authorizePersonRead($request, $person);
         $person->update(['is_active' => false]);
 
         $this->audit->record(

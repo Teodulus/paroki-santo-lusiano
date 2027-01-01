@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Middleware\AddSecurityHeaders;
 use App\Http\Middleware\EnsurePermission;
 use App\Http\Middleware\EnsureRole;
 use App\Http\Middleware\EnsureScope;
@@ -22,8 +23,9 @@ return Application::configure(basePath: dirname(__DIR__))
             'rls.context' => SetPostgresRlsContext::class,
         ]);
 
-        // Terapkan konteks identitas RLS pada seluruh rute web saat terhubung ke PostgreSQL
+        // Terapkan security headers dan konteks identitas RLS pada seluruh rute web
         $middleware->web(append: [
+            AddSecurityHeaders::class,
             SetPostgresRlsContext::class,
         ]);
     })

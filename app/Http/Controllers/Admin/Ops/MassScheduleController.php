@@ -17,8 +17,15 @@ class MassScheduleController extends Controller
         private readonly AuditLogService $audit
     ) {}
 
-    public function index(): View
+    public function index(Request $request): View
     {
+        $user = $request->user();
+        abort_unless(
+            $user && ($user->hasPermission('mass_schedule.manage') || $user->hasPermission('mass_schedule.verify')),
+            403,
+            'Anda tidak memiliki izin mengakses daftar jadwal Misa.'
+        );
+
         $schedules = DB::table('mass_schedules as m')
             ->join('church_locations as l', 'l.id', '=', 'm.church_location_id')
             ->join('mass_types as t', 't.id', '=', 'm.mass_type_id')

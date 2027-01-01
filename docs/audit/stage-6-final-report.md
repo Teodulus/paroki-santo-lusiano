@@ -1,0 +1,21 @@
+# 15. Laporan Akhir Tahap 6 (`stage-6-final-report`)
+- **Branch Kerja:** `feature/stage-6-integration-security-optimization` (dari `develop` merge hash `42831b4`).
+- **Seluruh 6 Temuan Awal + 1 Temuan Baru (`F-DB-02`) Telah Diselesaikan:**
+  - `F-INT-01`: Integrasi halaman publik (`News`, `Warta`, `MassSchedule`) ke tabel `published` Tahap 5.
+  - `F-SEC-01`: Hardening ekstensi MIME & `basename()` di `DocumentStorageService`.
+  - `F-SEC-02`: Middleware global `AddSecurityHeaders`.
+  - `F-DB-01`: `pastor_paroki` dapat membuka daftar berita (`news.create | news.publish`).
+  - `F-DB-02`: `pastor_paroki` dapat membuka & mengesahkan jadwal Misa (`mass_schedule.manage | mass_schedule.verify`).
+  - `F-SEC-03`: Defense-in-depth `ScopeAccessService` pada mutasi `PersonController` dan `FamilyController`.
+  - `F-RLS-01`: File `database/sql/rls_stage5_policies.sql` dibuat (status uji remote: **`MENUNGGU KONFIRMASI`**).
+- **Hasil Audit & Pengujian:**
+  - `./vendor/bin/pint --test` → **PASS (124 files)**
+  - `composer audit` → **0 vulnerabilities**
+  - `npm audit` → **0 vulnerabilities**
+  - `npm run build` → **SUKSES (`1.27s`)**
+  - `php artisan test` → **43 passed (333 assertions)**
+- **Hal yang Masih Menunggu Konfirmasi:**
+  - Project Supabase PostgreSQL/Storage remote & uji RLS nyata.
+  - Pengukuran Core Web Vitals (Lighthouse) & uji lintas browser (Firefox/Edge/Safari) pada staging.
+  - Data resmi bertanda `DATA MENUNGGU KONFIRMASI`.
+- **Status Akhir:** **TAHAP 6 SELESAI (LOKAL) — SIAP REVIEW UNTUK TAHAP 7**.

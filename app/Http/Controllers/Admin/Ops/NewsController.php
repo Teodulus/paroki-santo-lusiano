@@ -16,8 +16,15 @@ class NewsController extends Controller
         private readonly AuditLogService $audit
     ) {}
 
-    public function index(): View
+    public function index(Request $request): View
     {
+        $user = $request->user();
+        abort_unless(
+            $user && ($user->hasPermission('news.create') || $user->hasPermission('news.publish')),
+            403,
+            'Anda tidak memiliki izin mengakses daftar berita.'
+        );
+
         $articles = DB::table('news as n')
             ->join('news_categories as c', 'c.id', '=', 'n.news_category_id')
             ->select('n.*', 'c.name as category_name')

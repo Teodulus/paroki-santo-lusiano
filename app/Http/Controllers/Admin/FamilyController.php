@@ -80,6 +80,11 @@ class FamilyController extends Controller
 
     public function addMember(Request $request, Family $family): RedirectResponse
     {
+        if (! $this->scope->canAccessLingkungan($request->user(), $family->lingkungan_id)) {
+            $this->audit->record('authz.family.denied', 'denied', $request->user(), Family::class, $family->id, 'Akses ubah keluarga lintas lingkungan ditolak.', [], $request);
+            abort(403, 'Akses ditolak.');
+        }
+
         $data = $request->validate([
             'person_id' => ['required', 'uuid', 'exists:people,id'],
             'relation_type' => ['required', 'in:head,spouse,child,parent,other'],
@@ -101,6 +106,11 @@ class FamilyController extends Controller
 
     public function moveLingkungan(Request $request, Family $family): RedirectResponse
     {
+        if (! $this->scope->canAccessLingkungan($request->user(), $family->lingkungan_id)) {
+            $this->audit->record('authz.family.denied', 'denied', $request->user(), Family::class, $family->id, 'Akses pindah keluarga lintas lingkungan ditolak.', [], $request);
+            abort(403, 'Akses ditolak.');
+        }
+
         $data = $request->validate([
             'lingkungan_id' => ['required', 'uuid', 'exists:lingkungan,id'],
             'current_address' => ['nullable', 'string', 'max:500'],

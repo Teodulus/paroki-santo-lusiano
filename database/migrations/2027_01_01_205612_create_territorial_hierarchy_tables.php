@@ -65,11 +65,11 @@ return new class extends Migration
                     (wilayah_type = 'stasi' AND stasi_id IS NOT NULL)
                 )
             ");
-            DB::statement("
+            DB::statement('
                 ALTER TABLE lingkungan
                 ADD CONSTRAINT chk_lingkungan_number_positive
                 CHECK (number >= 1)
-            ");
+            ');
         }
     }
 

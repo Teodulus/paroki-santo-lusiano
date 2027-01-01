@@ -70,12 +70,12 @@ return new class extends Migration
         });
 
         if (DB::getDriverName() === 'pgsql') {
-            DB::statement("
+            DB::statement('
                 ALTER TABLE appointments
                 ADD CONSTRAINT chk_appointments_term_dates
                 CHECK (term_end >= term_start)
-            ");
-            DB::statement("
+            ');
+            DB::statement('
                 ALTER TABLE appointments
                 ADD CONSTRAINT chk_appointments_target_unit
                 CHECK (
@@ -85,7 +85,7 @@ return new class extends Migration
                     OR
                     (organizational_unit_id IS NOT NULL)
                 )
-            ");
+            ');
         }
     }
 

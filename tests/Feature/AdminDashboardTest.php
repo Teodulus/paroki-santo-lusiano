@@ -3,11 +3,9 @@
 namespace Tests\Feature;
 
 use App\Models\Appointment;
-use App\Models\AppointmentTerm;
 use App\Models\Family;
 use App\Models\Lingkungan;
 use App\Models\Person;
-use App\Models\Position;
 use App\Models\Role;
 use App\Models\Stasi;
 use App\Models\User;
