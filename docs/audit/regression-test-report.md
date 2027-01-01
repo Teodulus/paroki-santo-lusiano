@@ -1,0 +1,13 @@
+# 11. Laporan Regression Testing (`regression-test-report`)
+- **Perintah:** `php artisan test`
+- **Hasil Aktual:** **`43 passed (333 assertions)`** dalam **`43.71s`** — **0 failed**.
+- **Rincian Suite:**
+  - `Unit\ExampleTest` (1)
+  - `Feature\AuthAndRbacFoundationTest` (11)
+  - `Feature\MasterDataAndHierarchyTest` (6)
+  - `Feature\PublicWebsiteTest` (7)
+  - `Feature\AdminDashboardTest` (6)
+  - `Feature\OperationalModulesTest` (6)
+  - `Feature\Stage6IntegrationAndSecurityTest` (5)
+  - `Feature\ExampleTest` (1)
+- **Status Akhir:** **LULUS 100% (LOKAL SQLite)**.

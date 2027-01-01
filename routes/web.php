@@ -1,5 +1,19 @@
 <?php
 
+use App\Http\Controllers\Admin\AppointmentManagementController;
+use App\Http\Controllers\Admin\AuditLogController;
+use App\Http\Controllers\Admin\FamilyController;
+use App\Http\Controllers\Admin\Ops\ActivityController;
+use App\Http\Controllers\Admin\Ops\FinanceController;
+use App\Http\Controllers\Admin\Ops\NotificationController;
+use App\Http\Controllers\Admin\Ops\OperationalReportController;
+use App\Http\Controllers\Admin\Ops\OrganizationController;
+use App\Http\Controllers\Admin\Ops\SacramentController;
+use App\Http\Controllers\Admin\PersonController;
+use App\Http\Controllers\Admin\ReportController;
+use App\Http\Controllers\Admin\SettingsController;
+use App\Http\Controllers\Admin\TerritoryManagementController;
+use App\Http\Controllers\Admin\UserManagementController;
 use App\Http\Controllers\Auth\AuthController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\HomeController;
@@ -84,138 +98,138 @@ Route::post('/logout', [AuthController::class, 'logout'])
 // Portal / Dashboard Administrasi Internal (Tahap 1 & Tahap 4)
 Route::middleware(['auth', 'permission:dashboard.access'])->group(function () {
     Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
-    Route::get('/dashboard/pengaturan', [\App\Http\Controllers\Admin\SettingsController::class, 'index'])->name('admin.settings.index');
+    Route::get('/dashboard/pengaturan', [SettingsController::class, 'index'])->name('admin.settings.index');
 
     // Manajemen Wilayah (Stasi, Wilayah, Lingkungan)
     Route::middleware('permission:territorial.view')->prefix('dashboard/wilayah-paroki')->name('admin.territory.')->group(function () {
-        Route::get('/hierarki', [\App\Http\Controllers\Admin\TerritoryManagementController::class, 'hierarchy'])->name('hierarchy');
-        Route::get('/stasi', [\App\Http\Controllers\Admin\TerritoryManagementController::class, 'stasiIndex'])->name('stasi');
-        Route::get('/stasi/{stasi}', [\App\Http\Controllers\Admin\TerritoryManagementController::class, 'stasiShow'])->name('stasi.show');
-        Route::get('/wilayah', [\App\Http\Controllers\Admin\TerritoryManagementController::class, 'wilayahIndex'])->name('wilayah');
-        Route::get('/wilayah/{wilayah}', [\App\Http\Controllers\Admin\TerritoryManagementController::class, 'wilayahShow'])->name('wilayah.show');
-        Route::get('/lingkungan', [\App\Http\Controllers\Admin\TerritoryManagementController::class, 'lingkunganIndex'])->name('lingkungan');
-        Route::get('/lingkungan/{lingkungan}', [\App\Http\Controllers\Admin\TerritoryManagementController::class, 'lingkunganShow'])->name('lingkungan.show');
+        Route::get('/hierarki', [TerritoryManagementController::class, 'hierarchy'])->name('hierarchy');
+        Route::get('/stasi', [TerritoryManagementController::class, 'stasiIndex'])->name('stasi');
+        Route::get('/stasi/{stasi}', [TerritoryManagementController::class, 'stasiShow'])->name('stasi.show');
+        Route::get('/wilayah', [TerritoryManagementController::class, 'wilayahIndex'])->name('wilayah');
+        Route::get('/wilayah/{wilayah}', [TerritoryManagementController::class, 'wilayahShow'])->name('wilayah.show');
+        Route::get('/lingkungan', [TerritoryManagementController::class, 'lingkunganIndex'])->name('lingkungan');
+        Route::get('/lingkungan/{lingkungan}', [TerritoryManagementController::class, 'lingkunganShow'])->name('lingkungan.show');
     });
 
     // Manajemen Pengurus & Appointment
     Route::middleware('permission:territorial.view')->prefix('dashboard/pengurus')->name('admin.appointments.')->group(function () {
-        Route::get('/', [\App\Http\Controllers\Admin\AppointmentManagementController::class, 'index'])->name('index');
+        Route::get('/', [AppointmentManagementController::class, 'index'])->name('index');
         Route::middleware('permission:territorial.manage')->group(function () {
-            Route::get('/tambah', [\App\Http\Controllers\Admin\AppointmentManagementController::class, 'create'])->name('create');
-            Route::post('/', [\App\Http\Controllers\Admin\AppointmentManagementController::class, 'store'])->name('store');
-            Route::post('/{appointment}/akhiri', [\App\Http\Controllers\Admin\AppointmentManagementController::class, 'end'])->name('end');
-            Route::get('/duplikat', [\App\Http\Controllers\Admin\AppointmentManagementController::class, 'duplicates'])->name('duplicates');
+            Route::get('/tambah', [AppointmentManagementController::class, 'create'])->name('create');
+            Route::post('/', [AppointmentManagementController::class, 'store'])->name('store');
+            Route::post('/{appointment}/akhiri', [AppointmentManagementController::class, 'end'])->name('end');
+            Route::get('/duplikat', [AppointmentManagementController::class, 'duplicates'])->name('duplicates');
         });
     });
 
     // Data Umat
     Route::middleware('permission:parishioners.view')->prefix('dashboard/umat')->name('admin.people.')->group(function () {
-        Route::get('/', [\App\Http\Controllers\Admin\PersonController::class, 'index'])->name('index');
+        Route::get('/', [PersonController::class, 'index'])->name('index');
         Route::middleware('permission:parishioners.manage')->group(function () {
-            Route::get('/tambah', [\App\Http\Controllers\Admin\PersonController::class, 'create'])->name('create');
-            Route::post('/', [\App\Http\Controllers\Admin\PersonController::class, 'store'])->name('store');
-            Route::get('/{person}/edit', [\App\Http\Controllers\Admin\PersonController::class, 'edit'])->name('edit');
-            Route::put('/{person}', [\App\Http\Controllers\Admin\PersonController::class, 'update'])->name('update');
-            Route::post('/{person}/nonaktifkan', [\App\Http\Controllers\Admin\PersonController::class, 'deactivate'])->name('deactivate');
+            Route::get('/tambah', [PersonController::class, 'create'])->name('create');
+            Route::post('/', [PersonController::class, 'store'])->name('store');
+            Route::get('/{person}/edit', [PersonController::class, 'edit'])->name('edit');
+            Route::put('/{person}', [PersonController::class, 'update'])->name('update');
+            Route::post('/{person}/nonaktifkan', [PersonController::class, 'deactivate'])->name('deactivate');
         });
-        Route::get('/{person}', [\App\Http\Controllers\Admin\PersonController::class, 'show'])->name('show');
+        Route::get('/{person}', [PersonController::class, 'show'])->name('show');
     });
 
     // Data Keluarga
     Route::middleware('permission:parishioners.view')->prefix('dashboard/keluarga')->name('admin.families.')->group(function () {
-        Route::get('/', [\App\Http\Controllers\Admin\FamilyController::class, 'index'])->name('index');
+        Route::get('/', [FamilyController::class, 'index'])->name('index');
         Route::middleware('permission:parishioners.manage')->group(function () {
-            Route::get('/tambah', [\App\Http\Controllers\Admin\FamilyController::class, 'create'])->name('create');
-            Route::post('/', [\App\Http\Controllers\Admin\FamilyController::class, 'store'])->name('store');
-            Route::post('/{family}/anggota', [\App\Http\Controllers\Admin\FamilyController::class, 'addMember'])->name('members.add');
-            Route::post('/{family}/pindah', [\App\Http\Controllers\Admin\FamilyController::class, 'moveLingkungan'])->name('move');
+            Route::get('/tambah', [FamilyController::class, 'create'])->name('create');
+            Route::post('/', [FamilyController::class, 'store'])->name('store');
+            Route::post('/{family}/anggota', [FamilyController::class, 'addMember'])->name('members.add');
+            Route::post('/{family}/pindah', [FamilyController::class, 'moveLingkungan'])->name('move');
         });
-        Route::get('/{family}', [\App\Http\Controllers\Admin\FamilyController::class, 'show'])->name('show');
+        Route::get('/{family}', [FamilyController::class, 'show'])->name('show');
     });
 
     // Manajemen Pengguna & RBAC
     Route::middleware('permission:users.manage')->prefix('dashboard/pengguna')->name('admin.users.')->group(function () {
-        Route::get('/', [\App\Http\Controllers\Admin\UserManagementController::class, 'index'])->name('index');
-        Route::get('/{user}', [\App\Http\Controllers\Admin\UserManagementController::class, 'show'])->name('show');
-        Route::post('/{user}/status', [\App\Http\Controllers\Admin\UserManagementController::class, 'updateStatus'])->name('status');
-        Route::post('/{user}/role', [\App\Http\Controllers\Admin\UserManagementController::class, 'assignRole'])->middleware('permission:roles.assign')->name('roles.assign');
-        Route::post('/{user}/role/{assignment}/cabut', [\App\Http\Controllers\Admin\UserManagementController::class, 'revokeRole'])->middleware('permission:roles.assign')->name('roles.revoke');
-        Route::post('/{user}/permission-set', [\App\Http\Controllers\Admin\UserManagementController::class, 'assignPermissionSet'])->middleware('permission:roles.assign')->name('sets.assign');
+        Route::get('/', [UserManagementController::class, 'index'])->name('index');
+        Route::get('/{user}', [UserManagementController::class, 'show'])->name('show');
+        Route::post('/{user}/status', [UserManagementController::class, 'updateStatus'])->name('status');
+        Route::post('/{user}/role', [UserManagementController::class, 'assignRole'])->middleware('permission:roles.assign')->name('roles.assign');
+        Route::post('/{user}/role/{assignment}/cabut', [UserManagementController::class, 'revokeRole'])->middleware('permission:roles.assign')->name('roles.revoke');
+        Route::post('/{user}/permission-set', [UserManagementController::class, 'assignPermissionSet'])->middleware('permission:roles.assign')->name('sets.assign');
     });
 
     // Audit Log (Append-Only Read-Only)
-    Route::middleware('permission:audit.view')->get('/dashboard/audit-log', [\App\Http\Controllers\Admin\AuditLogController::class, 'index'])->name('admin.audit.index');
+    Route::middleware('permission:audit.view')->get('/dashboard/audit-log', [AuditLogController::class, 'index'])->name('admin.audit.index');
 
     // Laporan Dasar
-    Route::middleware('permission:territorial.view')->get('/dashboard/laporan', [\App\Http\Controllers\Admin\ReportController::class, 'index'])->name('admin.reports.index');
+    Route::middleware('permission:territorial.view')->get('/dashboard/laporan', [ReportController::class, 'index'])->name('admin.reports.index');
 
     // === TAHAP 5: MODUL OPERASIONAL PAROKI ===
     Route::prefix('dashboard/operasional')->name('admin.ops.')->group(function () {
         // 1. Sakramen
         Route::prefix('sakramen')->name('sacraments.')->group(function () {
-            Route::get('/', [\App\Http\Controllers\Admin\Ops\SacramentController::class, 'index'])->name('index');
-            Route::post('/', [\App\Http\Controllers\Admin\Ops\SacramentController::class, 'store'])->name('store');
-            Route::get('/{id}', [\App\Http\Controllers\Admin\Ops\SacramentController::class, 'show'])->name('show');
-            Route::post('/{id}/status', [\App\Http\Controllers\Admin\Ops\SacramentController::class, 'updateStatus'])->middleware('permission:sacrament.review')->name('status');
-            Route::post('/{id}/dokumen', [\App\Http\Controllers\Admin\Ops\SacramentController::class, 'uploadDocument'])->name('documents.upload');
-            Route::get('/dokumen/{docId}/unduh', [\App\Http\Controllers\Admin\Ops\SacramentController::class, 'downloadDocument'])->name('documents.download');
+            Route::get('/', [SacramentController::class, 'index'])->name('index');
+            Route::post('/', [SacramentController::class, 'store'])->name('store');
+            Route::get('/{id}', [SacramentController::class, 'show'])->name('show');
+            Route::post('/{id}/status', [SacramentController::class, 'updateStatus'])->middleware('permission:sacrament.review')->name('status');
+            Route::post('/{id}/dokumen', [SacramentController::class, 'uploadDocument'])->name('documents.upload');
+            Route::get('/dokumen/{docId}/unduh', [SacramentController::class, 'downloadDocument'])->name('documents.download');
         });
 
-        // 2. Jadwal Misa & Liturgi
-        Route::middleware('permission:mass_schedule.manage')->prefix('jadwal-misa')->name('mass.')->group(function () {
-            Route::get('/', [\App\Http\Controllers\Admin\Ops\MassScheduleController::class, 'index'])->name('index');
-            Route::post('/', [\App\Http\Controllers\Admin\Ops\MassScheduleController::class, 'store'])->name('store');
-            Route::post('/{id}/terbitkan', [\App\Http\Controllers\Admin\Ops\MassScheduleController::class, 'publish'])->middleware('permission:mass_schedule.verify')->name('publish');
+        // 2. Jadwal Misa & Liturgi (SoD: index untuk manage ATAU verify; store untuk manage; publish untuk verify)
+        Route::prefix('jadwal-misa')->name('mass.')->group(function () {
+            Route::get('/', [App\Http\Controllers\Admin\Ops\MassScheduleController::class, 'index'])->name('index');
+            Route::post('/', [App\Http\Controllers\Admin\Ops\MassScheduleController::class, 'store'])->middleware('permission:mass_schedule.manage')->name('store');
+            Route::post('/{id}/terbitkan', [App\Http\Controllers\Admin\Ops\MassScheduleController::class, 'publish'])->middleware('permission:mass_schedule.verify')->name('publish');
         });
 
         // 3. Kegiatan & Pendaftaran
         Route::prefix('kegiatan')->name('activities.')->group(function () {
-            Route::get('/', [\App\Http\Controllers\Admin\Ops\ActivityController::class, 'index'])->name('index');
-            Route::post('/', [\App\Http\Controllers\Admin\Ops\ActivityController::class, 'store'])->middleware('permission:activity.manage')->name('store');
-            Route::post('/{id}/daftar', [\App\Http\Controllers\Admin\Ops\ActivityController::class, 'register'])->name('register');
-            Route::post('/presensi/{registrationId}', [\App\Http\Controllers\Admin\Ops\ActivityController::class, 'checkIn'])->middleware('permission:activity.manage')->name('checkin');
+            Route::get('/', [ActivityController::class, 'index'])->name('index');
+            Route::post('/', [ActivityController::class, 'store'])->middleware('permission:activity.manage')->name('store');
+            Route::post('/{id}/daftar', [ActivityController::class, 'register'])->name('register');
+            Route::post('/presensi/{registrationId}', [ActivityController::class, 'checkIn'])->middleware('permission:activity.manage')->name('checkin');
         });
 
         // 4. Organisasi Kategorial
         Route::middleware('permission:organization.manage')->prefix('organisasi')->name('organizations.')->group(function () {
-            Route::get('/', [\App\Http\Controllers\Admin\Ops\OrganizationController::class, 'index'])->name('index');
-            Route::get('/{id}', [\App\Http\Controllers\Admin\Ops\OrganizationController::class, 'show'])->name('show');
-            Route::post('/{id}/anggota', [\App\Http\Controllers\Admin\Ops\OrganizationController::class, 'addMember'])->name('members.add');
+            Route::get('/', [OrganizationController::class, 'index'])->name('index');
+            Route::get('/{id}', [OrganizationController::class, 'show'])->name('show');
+            Route::post('/{id}/anggota', [OrganizationController::class, 'addMember'])->name('members.add');
         });
 
         // 5. Keuangan DKP (tertutup bagi non-DKP)
         Route::middleware('permission:finance.view')->prefix('keuangan')->name('finance.')->group(function () {
-            Route::get('/', [\App\Http\Controllers\Admin\Ops\FinanceController::class, 'index'])->name('index');
-            Route::post('/akun', [\App\Http\Controllers\Admin\Ops\FinanceController::class, 'storeAccount'])->middleware('permission:finance.create')->name('accounts.store');
-            Route::post('/kategori', [\App\Http\Controllers\Admin\Ops\FinanceController::class, 'storeCategory'])->middleware('permission:finance.create')->name('categories.store');
-            Route::post('/transaksi', [\App\Http\Controllers\Admin\Ops\FinanceController::class, 'storeTransaction'])->middleware('permission:finance.create')->name('transactions.store');
-            Route::post('/transaksi/{id}/setujui', [\App\Http\Controllers\Admin\Ops\FinanceController::class, 'approve'])->middleware('permission:finance.approve')->name('transactions.approve');
-            Route::post('/transaksi/{id}/reversal', [\App\Http\Controllers\Admin\Ops\FinanceController::class, 'reverse'])->middleware('permission:finance.approve')->name('transactions.reverse');
+            Route::get('/', [FinanceController::class, 'index'])->name('index');
+            Route::post('/akun', [FinanceController::class, 'storeAccount'])->middleware('permission:finance.create')->name('accounts.store');
+            Route::post('/kategori', [FinanceController::class, 'storeCategory'])->middleware('permission:finance.create')->name('categories.store');
+            Route::post('/transaksi', [FinanceController::class, 'storeTransaction'])->middleware('permission:finance.create')->name('transactions.store');
+            Route::post('/transaksi/{id}/setujui', [FinanceController::class, 'approve'])->middleware('permission:finance.approve')->name('transactions.approve');
+            Route::post('/transaksi/{id}/reversal', [FinanceController::class, 'reverse'])->middleware('permission:finance.approve')->name('transactions.reverse');
         });
 
-        // 6. Berita & Pengumuman (CMS dengan SoD)
+        // 6. Berita & Pengumuman (CMS dengan SoD — index diizinkan untuk news.create ATAU news.publish)
         Route::prefix('berita')->name('news.')->group(function () {
-            Route::get('/', [\App\Http\Controllers\Admin\Ops\NewsController::class, 'index'])->middleware('permission:news.create')->name('index');
-            Route::post('/', [\App\Http\Controllers\Admin\Ops\NewsController::class, 'store'])->middleware('permission:news.create')->name('store');
-            Route::post('/{id}/review', [\App\Http\Controllers\Admin\Ops\NewsController::class, 'submitReview'])->middleware('permission:news.review')->name('review');
-            Route::post('/{id}/terbitkan', [\App\Http\Controllers\Admin\Ops\NewsController::class, 'publish'])->middleware('permission:news.publish')->name('publish');
+            Route::get('/', [App\Http\Controllers\Admin\Ops\NewsController::class, 'index'])->name('index');
+            Route::post('/', [App\Http\Controllers\Admin\Ops\NewsController::class, 'store'])->middleware('permission:news.create')->name('store');
+            Route::post('/{id}/review', [App\Http\Controllers\Admin\Ops\NewsController::class, 'submitReview'])->middleware('permission:news.review')->name('review');
+            Route::post('/{id}/terbitkan', [App\Http\Controllers\Admin\Ops\NewsController::class, 'publish'])->middleware('permission:news.publish')->name('publish');
         });
 
         // 7. Warta Paroki
         Route::middleware('permission:warta.manage')->prefix('warta')->name('warta.')->group(function () {
-            Route::get('/', [\App\Http\Controllers\Admin\Ops\WartaController::class, 'index'])->name('index');
-            Route::post('/', [\App\Http\Controllers\Admin\Ops\WartaController::class, 'store'])->name('store');
-            Route::post('/{id}/terbitkan', [\App\Http\Controllers\Admin\Ops\WartaController::class, 'publish'])->name('publish');
+            Route::get('/', [App\Http\Controllers\Admin\Ops\WartaController::class, 'index'])->name('index');
+            Route::post('/', [App\Http\Controllers\Admin\Ops\WartaController::class, 'store'])->name('store');
+            Route::post('/{id}/terbitkan', [App\Http\Controllers\Admin\Ops\WartaController::class, 'publish'])->name('publish');
         });
 
         // 8. Notifikasi Internal
         Route::prefix('notifikasi')->name('notifications.')->group(function () {
-            Route::get('/', [\App\Http\Controllers\Admin\Ops\NotificationController::class, 'index'])->name('index');
-            Route::post('/baca-semua', [\App\Http\Controllers\Admin\Ops\NotificationController::class, 'markAllRead'])->name('read_all');
-            Route::post('/{id}/baca', [\App\Http\Controllers\Admin\Ops\NotificationController::class, 'markRead'])->name('read');
+            Route::get('/', [NotificationController::class, 'index'])->name('index');
+            Route::post('/baca-semua', [NotificationController::class, 'markAllRead'])->name('read_all');
+            Route::post('/{id}/baca', [NotificationController::class, 'markRead'])->name('read');
         });
 
         // 9. Laporan Operasional
-        Route::middleware('permission:report.view')->get('/laporan', [\App\Http\Controllers\Admin\Ops\OperationalReportController::class, 'index'])->name('reports.index');
+        Route::middleware('permission:report.view')->get('/laporan', [OperationalReportController::class, 'index'])->name('reports.index');
     });
 });

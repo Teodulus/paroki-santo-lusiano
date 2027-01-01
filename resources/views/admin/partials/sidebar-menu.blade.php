@@ -20,7 +20,7 @@
 
     <div class="small text-uppercase fw-bold psl-text-muted px-2 pt-3">Operasional Paroki</div>
     <a href="{{ route('admin.ops.sacraments.index') }}" class="psl-sidebar-link {{ request()->routeIs('admin.ops.sacraments.*') ? 'active' : '' }}"><i class="bi bi-droplet"></i> Sakramen</a>
-    @if ($currentUser?->hasPermission('mass_schedule.manage'))
+    @if ($currentUser?->hasPermission('mass_schedule.manage') || $currentUser?->hasPermission('mass_schedule.verify'))
         <a href="{{ route('admin.ops.mass.index') }}" class="psl-sidebar-link {{ request()->routeIs('admin.ops.mass.*') ? 'active' : '' }}"><i class="bi bi-clock"></i> Jadwal Misa</a>
     @endif
     <a href="{{ route('admin.ops.activities.index') }}" class="psl-sidebar-link {{ request()->routeIs('admin.ops.activities.*') ? 'active' : '' }}"><i class="bi bi-calendar-event"></i> Kegiatan</a>
@@ -30,7 +30,7 @@
     @if ($currentUser?->hasPermission('finance.view'))
         <a href="{{ route('admin.ops.finance.index') }}" class="psl-sidebar-link {{ request()->routeIs('admin.ops.finance.*') ? 'active' : '' }}"><i class="bi bi-cash-stack"></i> Keuangan DKP</a>
     @endif
-    @if ($currentUser?->hasPermission('news.create'))
+    @if ($currentUser?->hasPermission('news.create') || $currentUser?->hasPermission('news.publish'))
         <a href="{{ route('admin.ops.news.index') }}" class="psl-sidebar-link {{ request()->routeIs('admin.ops.news.*') ? 'active' : '' }}"><i class="bi bi-newspaper"></i> Berita &amp; CMS</a>
     @endif
     @if ($currentUser?->hasPermission('warta.manage'))
