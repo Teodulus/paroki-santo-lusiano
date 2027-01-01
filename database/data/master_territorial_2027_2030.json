@@ -1,0 +1,1549 @@
+{
+  "term": {
+    "code": "2027-2030",
+    "name": "Masa Bakti 2027–2030",
+    "start_date": "2027-01-01",
+    "end_date": "2030-12-31"
+  },
+  "wilayah": [
+    {
+      "order": 1,
+      "code": "WIL-01",
+      "stasi": null,
+      "name": "St. Lusiano",
+      "wilayah_type": "main_church",
+      "officers": [
+        "Hendrawan Kusuma",
+        "Adi Nugroho",
+        "Ratna Dewi Lestari",
+        "Susanti Widayati",
+        "Eko Prasetyo"
+      ]
+    },
+    {
+      "order": 2,
+      "code": "WIL-02",
+      "stasi": null,
+      "name": "St. Paulus",
+      "wilayah_type": "main_church",
+      "officers": [
+        "Hendra Wijaya",
+        "Budiman Salim",
+        "Melani Tanuwijaya",
+        "Susi Gunawan",
+        "Rudy Setiadi"
+      ]
+    },
+    {
+      "order": 3,
+      "code": "WIL-03",
+      "stasi": null,
+      "name": "St. Tomas Aquinas",
+      "wilayah_type": "main_church",
+      "officers": [
+        "Prof. Dr. Suryadi Prawiro",
+        "Dr. Bambang Wicaksono",
+        "Dwi Wulandari",
+        "Sri Mulyani",
+        "Roni Hartanto"
+      ]
+    },
+    {
+      "order": 4,
+      "code": "WIL-04",
+      "stasi": null,
+      "name": "St. Mikael",
+      "wilayah_type": "main_church",
+      "officers": [
+        "Kol. (Purn.) Haryanto Wibowo",
+        "Letkol. Parlindungan Sihombing",
+        "Ayu Lestari",
+        "Dina Simbolon",
+        "Joko Widodo Santoso"
+      ]
+    },
+    {
+      "order": 5,
+      "code": "WIL-05",
+      "stasi": null,
+      "name": "St. Yohanes Pembaptis",
+      "wilayah_type": "main_church",
+      "officers": [
+        "Budiarto Pranoto",
+        "Agus Santoso",
+        "Indah Permatasari",
+        "Tri Utami Kusuma",
+        "Fajar Nugraha"
+      ]
+    },
+    {
+      "order": 6,
+      "code": "WIL-06",
+      "stasi": null,
+      "name": "St. Maria Bunda Allah",
+      "wilayah_type": "main_church",
+      "officers": [
+        "Endang Sulistyowati",
+        "Hermawan Suryo",
+        "Novita Sari",
+        "Yulianti Rahayu",
+        "Dewi Puspitasari"
+      ]
+    },
+    {
+      "order": 7,
+      "code": "WIL-07",
+      "stasi": null,
+      "name": "St. Fransiskus Asisi",
+      "wilayah_type": "main_church",
+      "officers": [
+        "Slamet Riyadi",
+        "Wahyu Utama",
+        "Widya Astuti",
+        "Tri Rahayu",
+        "Dimas Pratama"
+      ]
+    },
+    {
+      "order": 8,
+      "code": "WIL-08",
+      "stasi": null,
+      "name": "St. Agustinus",
+      "wilayah_type": "main_church",
+      "officers": [
+        "Dedi Iskandar",
+        "Bagus Setiawan",
+        "Retno Sari",
+        "Ayu Utami",
+        "Arif Budiman"
+      ]
+    },
+    {
+      "order": 9,
+      "code": "WIL-09",
+      "stasi": null,
+      "name": "St. Theresia dari Kalkuta",
+      "wilayah_type": "main_church",
+      "officers": [
+        "Gunawan Liem",
+        "Hendro Kurniawan",
+        "Ratna Kusuma",
+        "Yuniarti Santoso",
+        "Budi Santoso"
+      ]
+    },
+    {
+      "order": 10,
+      "code": "WIL-10",
+      "stasi": null,
+      "name": "St. Ignatius Loyola",
+      "wilayah_type": "main_church",
+      "officers": [
+        "Darmawan Tjahjadi",
+        "Denny Pratama",
+        "Amanda Wijaya",
+        "Lina Salim",
+        "Rio Mahendra"
+      ]
+    },
+    {
+      "order": 11,
+      "code": "WIL-11",
+      "stasi": "Stasi St. Margaretha",
+      "name": "St. Margaretha",
+      "wilayah_type": "stasi",
+      "officers": [
+        "Haryo Wicaksono",
+        "Eko Susilo",
+        "Rini Puspita",
+        "Tuti Astuti",
+        "Agus Setiadi"
+      ]
+    },
+    {
+      "order": 12,
+      "code": "WIL-12",
+      "stasi": "Stasi St. Margaretha",
+      "name": "St. Agatha",
+      "wilayah_type": "stasi",
+      "officers": [
+        "Irwan Setiadi",
+        "Wahyu Saputra",
+        "Ratna Kartika",
+        "Melati Sari",
+        "Hendro Wibowo"
+      ]
+    },
+    {
+      "order": 13,
+      "code": "WIL-13",
+      "stasi": "Stasi St. Joseph",
+      "name": "St. Joseph",
+      "wilayah_type": "stasi",
+      "officers": [
+        "Sugeng Raharjo",
+        "Bambang Irawan",
+        "Agung Pratama",
+        "Yuliana Dewi",
+        "Wahyu Santoso"
+      ]
+    },
+    {
+      "order": 14,
+      "code": "WIL-14",
+      "stasi": "Stasi St. Joseph",
+      "name": "St. Stefanus Martir",
+      "wilayah_type": "stasi",
+      "officers": [
+        "Natalia Sitepu",
+        "Agus Tarigan",
+        "Putri Anggraeni",
+        "Sinta Manullang",
+        "Hendra Ginting"
+      ]
+    },
+    {
+      "order": 15,
+      "code": "WIL-15",
+      "stasi": "Stasi St. Anastasia",
+      "name": "St. Anastasia",
+      "wilayah_type": "stasi",
+      "officers": [
+        "Lidya Kurniasari",
+        "Budianto Purnomo",
+        "Yulianti Pratiwi",
+        "Indah Kusuma",
+        "Sinta Lestari"
+      ]
+    },
+    {
+      "order": 16,
+      "code": "WIL-16",
+      "stasi": "Stasi St. Anastasia",
+      "name": "St. Katarina Laboure",
+      "wilayah_type": "stasi",
+      "officers": [
+        "Reza Mahesa",
+        "Bagas Saputra",
+        "Wulandari Putri",
+        "Kartika Sari",
+        "Adi Wibowo"
+      ]
+    },
+    {
+      "order": 17,
+      "code": "WIL-17",
+      "stasi": "Stasi Hanna Simeon",
+      "name": "St. Simeon",
+      "wilayah_type": "stasi",
+      "officers": [
+        "Frans Patty",
+        "Kresna Murti",
+        "Yuliana Latupeirissa",
+        "Rina Manoppo",
+        "Ricky Pattinama"
+      ]
+    },
+    {
+      "order": 18,
+      "code": "WIL-18",
+      "stasi": "Stasi Hanna Simeon",
+      "name": "St. Hanna",
+      "wilayah_type": "stasi",
+      "officers": [
+        "Rina Kusumawati",
+        "Binsar Simbolon",
+        "Dwi Lestari",
+        "Novita Sinaga",
+        "Agus Sihombing"
+      ]
+    },
+    {
+      "order": 19,
+      "code": "WIL-19",
+      "stasi": "Stasi St. Petersburg",
+      "name": "St. Petrus Claver",
+      "wilayah_type": "stasi",
+      "officers": [
+        "Hartono Liem",
+        "Hendra Tanoto",
+        "Lina Wijaya",
+        "Susi Ongko",
+        "Arya Prakoso"
+      ]
+    },
+    {
+      "order": 20,
+      "code": "WIL-20",
+      "stasi": "Stasi St. Petersburg",
+      "name": "St. Sirilus & Metodius",
+      "wilayah_type": "stasi",
+      "officers": [
+        "Adi Kusumo",
+        "Reno Putra",
+        "Yenni Tan",
+        "Indah Chandra",
+        "Hendra Gunawan"
+      ]
+    },
+    {
+      "order": 21,
+      "code": "WIL-21",
+      "stasi": "Stasi St. Paskalis",
+      "name": "St. Paskalis",
+      "wilayah_type": "stasi",
+      "officers": [
+        "Bayu Hermawan",
+        "Supriyanto",
+        "Eko Prasetio",
+        "Dwi Atmoko",
+        "Sigit Santoso"
+      ]
+    },
+    {
+      "order": 22,
+      "code": "WIL-22",
+      "stasi": "Stasi St. Paskalis",
+      "name": "St. Karolus Borromeus",
+      "wilayah_type": "stasi",
+      "officers": [
+        "Gunarto Wijaya",
+        "Budi Pramono",
+        "Ayu Lestari Dewi",
+        "Rini Gunawan",
+        "Raka Wicaksono"
+      ]
+    }
+  ],
+  "lingkungan": [
+    {
+      "number": 1,
+      "code": "LING-001",
+      "wilayah_name": "St. Lusiano",
+      "name": "St. Petrus Rasul",
+      "officers": [
+        "Bambang Sutrisno",
+        "Andi Saputra",
+        "Retno Wati",
+        "Hendra Purnama",
+        "Sri Lestari"
+      ]
+    },
+    {
+      "number": 2,
+      "code": "LING-002",
+      "wilayah_name": "St. Lusiano",
+      "name": "St. Andreas",
+      "officers": [
+        "Ratna Wulandari",
+        "Eko Nugroho",
+        "Dwi Astuti",
+        "Bayu Aji",
+        "Yuni Rahayu"
+      ]
+    },
+    {
+      "number": 3,
+      "code": "LING-003",
+      "wilayah_name": "St. Lusiano",
+      "name": "St. Yakobus Mayor",
+      "officers": [
+        "Agung Prasetyo",
+        "Dimas Prakoso",
+        "Sinta Dewi",
+        "Rudi Hartono",
+        "Indah Pratiwi"
+      ]
+    },
+    {
+      "number": 4,
+      "code": "LING-004",
+      "wilayah_name": "St. Lusiano",
+      "name": "St. Yohanes Penginjil",
+      "officers": [
+        "Sri Rahayu",
+        "Arifin Hidayat",
+        "Susanti Utami",
+        "Budiarto",
+        "Kartika Putri"
+      ]
+    },
+    {
+      "number": 5,
+      "code": "LING-005",
+      "wilayah_name": "St. Lusiano",
+      "name": "St. Filipus",
+      "officers": [
+        "Dwi Cahyono",
+        "Adi Putra",
+        "Novita Anggraini",
+        "Joko Susilo",
+        "Tri Utami"
+      ]
+    },
+    {
+      "number": 6,
+      "code": "LING-006",
+      "wilayah_name": "St. Paulus",
+      "name": "St. Timotius",
+      "officers": [
+        "Daniel Tanuwijaya",
+        "Kevin Chandra",
+        "Susi Wijaya",
+        "Ivan Setiawan",
+        "Melani Ongko"
+      ]
+    },
+    {
+      "number": 7,
+      "code": "LING-007",
+      "wilayah_name": "St. Paulus",
+      "name": "St. Titus",
+      "officers": [
+        "Hanny Haliman",
+        "Hendra Tan",
+        "Jessica Liem",
+        "Rendy Gunawan",
+        "Lina Salim"
+      ]
+    },
+    {
+      "number": 8,
+      "code": "LING-008",
+      "wilayah_name": "St. Paulus",
+      "name": "St. Barnabas",
+      "officers": [
+        "Rendy Kurniawan",
+        "Aldi Budiman",
+        "Yenni Tan",
+        "Susanto Liem",
+        "Rina Tanoto"
+      ]
+    },
+    {
+      "number": 9,
+      "code": "LING-009",
+      "wilayah_name": "St. Paulus",
+      "name": "St. Lukas",
+      "officers": [
+        "Fanny Ongko",
+        "Raymond Halim",
+        "Lusi Gunawan",
+        "Denny Chandra",
+        "Dewi Haliman"
+      ]
+    },
+    {
+      "number": 10,
+      "code": "LING-010",
+      "wilayah_name": "St. Paulus",
+      "name": "St. Markus",
+      "officers": [
+        "Ivan Setiadi",
+        "Calvin Wijaya",
+        "Nadia Tanuwijaya",
+        "Rio Santoso",
+        "Sinta Salim"
+      ]
+    },
+    {
+      "number": 11,
+      "code": "LING-011",
+      "wilayah_name": "St. Tomas Aquinas",
+      "name": "St. Albertus Agung",
+      "officers": [
+        "Wahyu Nugroho",
+        "Fajar Setyawan",
+        "Kartika Sari",
+        "Bayu Kristanto",
+        "Indah Permata"
+      ]
+    },
+    {
+      "number": 12,
+      "code": "LING-012",
+      "wilayah_name": "St. Tomas Aquinas",
+      "name": "St. Katarina dari Siena",
+      "officers": [
+        "Kartika Puspita",
+        "Dewi Lestari",
+        "Wulandari Sari",
+        "Joko Purnomo",
+        "Ratna Mulyani"
+      ]
+    },
+    {
+      "number": 13,
+      "code": "LING-013",
+      "wilayah_name": "St. Tomas Aquinas",
+      "name": "St. Dominikus",
+      "officers": [
+        "Bayu Kristanto",
+        "Reza Pratama",
+        "Putri Rahayu",
+        "Eko Wardoyo",
+        "Susanti Dewi"
+      ]
+    },
+    {
+      "number": 14,
+      "code": "LING-014",
+      "wilayah_name": "St. Tomas Aquinas",
+      "name": "St. Rosa dari Lima",
+      "officers": [
+        "Indah Kusumawardani",
+        "Melati Putri",
+        "Astuti Handayani",
+        "Bagus Saputra",
+        "Widya Ningsih"
+      ]
+    },
+    {
+      "number": 15,
+      "code": "LING-015",
+      "wilayah_name": "St. Tomas Aquinas",
+      "name": "St. Martinus de Porres",
+      "officers": [
+        "Joko Susanto",
+        "Adi Wibisono",
+        "Dewi Anggraini",
+        "Sigit Purnomo",
+        "Dian Puspita"
+      ]
+    },
+    {
+      "number": 16,
+      "code": "LING-016",
+      "wilayah_name": "St. Mikael",
+      "name": "St. Gabriel",
+      "officers": [
+        "Erwin Simanjuntak",
+        "Hotman Sihombing",
+        "Kristina Manullang",
+        "Sigit Haryanto",
+        "Rina Sitepu"
+      ]
+    },
+    {
+      "number": 17,
+      "code": "LING-017",
+      "wilayah_name": "St. Mikael",
+      "name": "St. Rafael",
+      "officers": [
+        "Martha Manullang",
+        "Poltak Simbolon",
+        "Dian Puspitasari",
+        "Teguh Santoso",
+        "Ester Pangaribuan"
+      ]
+    },
+    {
+      "number": 18,
+      "code": "LING-018",
+      "wilayah_name": "St. Mikael",
+      "name": "St. Georgius",
+      "officers": [
+        "Sigit Purnomo",
+        "Haryo Kusumo",
+        "Endang Widayati",
+        "Erwin Nainggolan",
+        "Rini Astuti"
+      ]
+    },
+    {
+      "number": 19,
+      "code": "LING-019",
+      "wilayah_name": "St. Mikael",
+      "name": "St. Joan of Arc",
+      "officers": [
+        "Dian Puspita",
+        "Tiur Siahaan",
+        "Dewi Tampubolon",
+        "Eko Purwanto",
+        "Tuti Wulandari"
+      ]
+    },
+    {
+      "number": 20,
+      "code": "LING-020",
+      "wilayah_name": "St. Mikael",
+      "name": "St. Longinus",
+      "officers": [
+        "Teguh Santoso",
+        "Agus Waluyo",
+        "Ratna Ningsih",
+        "Budi Raharjo",
+        "Yuni Kartika"
+      ]
+    },
+    {
+      "number": 21,
+      "code": "LING-021",
+      "wilayah_name": "St. Yohanes Pembaptis",
+      "name": "St. Zakharia",
+      "officers": [
+        "Eko Wardoyo",
+        "Budi Setiawan",
+        "Tri Utami Dewi",
+        "Adi Wibisono",
+        "Anggraini Putri"
+      ]
+    },
+    {
+      "number": 22,
+      "code": "LING-022",
+      "wilayah_name": "St. Yohanes Pembaptis",
+      "name": "St. Elisabet",
+      "officers": [
+        "Tri Utami Rahayu",
+        "Rini Marlina",
+        "Sari Handayani",
+        "Fajar Ramadhan",
+        "Lestari Putri"
+      ]
+    },
+    {
+      "number": 23,
+      "code": "LING-023",
+      "wilayah_name": "St. Yohanes Pembaptis",
+      "name": "St. Bartolomeus",
+      "officers": [
+        "Adi Wibisono",
+        "Dwi Prasetyo",
+        "Fitriani Sari",
+        "Eko Subagyo",
+        "Novita Dewi"
+      ]
+    },
+    {
+      "number": 24,
+      "code": "LING-024",
+      "wilayah_name": "St. Yohanes Pembaptis",
+      "name": "St. Matius",
+      "officers": [
+        "Dewi Anggraini",
+        "Agung Nugroho",
+        "Yuniarti Putri",
+        "Pranoto Widodo",
+        "Widyawati"
+      ]
+    },
+    {
+      "number": 25,
+      "code": "LING-025",
+      "wilayah_name": "St. Yohanes Pembaptis",
+      "name": "St. Simon Zelot",
+      "officers": [
+        "Fajar Kurniawan",
+        "Suyanto",
+        "Suryani Astuti",
+        "Heri Subagyo",
+        "Retno Palupi"
+      ]
+    },
+    {
+      "number": 26,
+      "code": "LING-026",
+      "wilayah_name": "St. Maria Bunda Allah",
+      "name": "St. Yoakim",
+      "officers": [
+        "Heri Subagyo",
+        "Slamet Raharjo",
+        "Yuniarti Dewi",
+        "Lestari Handayani",
+        "Fitriani Putri"
+      ]
+    },
+    {
+      "number": 27,
+      "code": "LING-027",
+      "wilayah_name": "St. Maria Bunda Allah",
+      "name": "St. Anna",
+      "officers": [
+        "Yuniarti Kusuma",
+        "Lestari Sari",
+        "Novita Rahayu",
+        "Heri Wibowo",
+        "Endang Pratiwi"
+      ]
+    },
+    {
+      "number": 28,
+      "code": "LING-028",
+      "wilayah_name": "St. Maria Bunda Allah",
+      "name": "St. Maria dari Fatima",
+      "officers": [
+        "Lestari Handayani",
+        "Lilis Suryani",
+        "Dewi Puspita",
+        "Rudiyanto",
+        "Widya Lestari"
+      ]
+    },
+    {
+      "number": 29,
+      "code": "LING-029",
+      "wilayah_name": "St. Maria Bunda Allah",
+      "name": "St. Maria dari Lourdes",
+      "officers": [
+        "Fitriani Kusuma",
+        "Nining Astuti",
+        "Rini Wulandari",
+        "Winarno",
+        "Suryani Dewi"
+      ]
+    },
+    {
+      "number": 30,
+      "code": "LING-030",
+      "wilayah_name": "St. Maria Bunda Allah",
+      "name": "St. Bernadette",
+      "officers": [
+        "Novita Sari Dewi",
+        "Ayu Pratiwi",
+        "Ratna Ningsih",
+        "Kurniawan Adi",
+        "Ayu Kusuma"
+      ]
+    },
+    {
+      "number": 31,
+      "code": "LING-031",
+      "wilayah_name": "St. Fransiskus Asisi",
+      "name": "St. Klara",
+      "officers": [
+        "Widyawati Santoso",
+        "Astuti Rahayu",
+        "Suryani Putri",
+        "Rudiyanto Putra",
+        "Retno Utami"
+      ]
+    },
+    {
+      "number": 32,
+      "code": "LING-032",
+      "wilayah_name": "St. Fransiskus Asisi",
+      "name": "St. Antonius dari Padua",
+      "officers": [
+        "Rudiyanto",
+        "Bagus Pratama",
+        "Wulandari Dewi",
+        "Winarno Hadi",
+        "Sri Rahayu"
+      ]
+    },
+    {
+      "number": 33,
+      "code": "LING-033",
+      "wilayah_name": "St. Fransiskus Asisi",
+      "name": "St. Bonaventura",
+      "officers": [
+        "Winarno",
+        "Dwi Santoso",
+        "Dewi Kartika",
+        "Kurniawan Jaya",
+        "Sinta Dewi"
+      ]
+    },
+    {
+      "number": 34,
+      "code": "LING-034",
+      "wilayah_name": "St. Fransiskus Asisi",
+      "name": "St. Padre Pio",
+      "officers": [
+        "Kurniawan Wijaya",
+        "Hendrawan",
+        "Sari Wulandari",
+        "Slamet Widodo",
+        "Tri Astuti"
+      ]
+    },
+    {
+      "number": 35,
+      "code": "LING-035",
+      "wilayah_name": "St. Fransiskus Asisi",
+      "name": "St. Elisabet dari Hungaria",
+      "officers": [
+        "Suryani Widayati",
+        "Putri Lestari",
+        "Anggraini Sari",
+        "Widyawati",
+        "Yuni Astuti"
+      ]
+    },
+    {
+      "number": 36,
+      "code": "LING-036",
+      "wilayah_name": "St. Agustinus",
+      "name": "St. Monika",
+      "officers": [
+        "Retno Palupi",
+        "Sari Puspita",
+        "Ayu Kusumawati",
+        "Arief Budiman",
+        "Ningsih Rahayu"
+      ]
+    },
+    {
+      "number": 37,
+      "code": "LING-037",
+      "wilayah_name": "St. Agustinus",
+      "name": "St. Ambrosius",
+      "officers": [
+        "Arief Budiman",
+        "Eko Suprapto",
+        "Astuti Dewi",
+        "Suryo Utomo",
+        "Ratna Sari"
+      ]
+    },
+    {
+      "number": 38,
+      "code": "LING-038",
+      "wilayah_name": "St. Agustinus",
+      "name": "St. Hieronimus",
+      "officers": [
+        "Suryo Utomo",
+        "Adi Pramono",
+        "Dewi Mulyani",
+        "Bagus Saputra",
+        "Kartika Dewi"
+      ]
+    },
+    {
+      "number": 39,
+      "code": "LING-039",
+      "wilayah_name": "St. Agustinus",
+      "name": "St. Gregorius Agung",
+      "officers": [
+        "Bagus Saputra",
+        "Rony Setiawan",
+        "Lestari Ningrum",
+        "Dedi Iskandar",
+        "Sari Indah"
+      ]
+    },
+    {
+      "number": 40,
+      "code": "LING-040",
+      "wilayah_name": "St. Agustinus",
+      "name": "St. Benediktus",
+      "officers": [
+        "Ayu Kusuma",
+        "Dwi Hartono",
+        "Retno Widayati",
+        "Arief Santoso",
+        "Dewi Rahayu"
+      ]
+    },
+    {
+      "number": 41,
+      "code": "LING-041",
+      "wilayah_name": "St. Theresia dari Kalkuta",
+      "name": "St. Vinsensius a Paulo",
+      "officers": [
+        "Dimas Pratama",
+        "Budi Utomo",
+        "Ratna Ningsih",
+        "Arifin Susanto",
+        "Melani Putri"
+      ]
+    },
+    {
+      "number": 42,
+      "code": "LING-042",
+      "wilayah_name": "St. Theresia dari Kalkuta",
+      "name": "St. Luisa de Marillac",
+      "officers": [
+        "Ratna Ningsih",
+        "Wulandari Astuti",
+        "Amanda Salim",
+        "Yudi Hartono",
+        "Sari Lestari"
+      ]
+    },
+    {
+      "number": 43,
+      "code": "LING-043",
+      "wilayah_name": "St. Theresia dari Kalkuta",
+      "name": "St. Laurensius",
+      "officers": [
+        "Arifin Wibowo",
+        "Eko Waskito",
+        "Endang Rahayu",
+        "Rony Saputro",
+        "Putri Dewi"
+      ]
+    },
+    {
+      "number": 44,
+      "code": "LING-044",
+      "wilayah_name": "St. Theresia dari Kalkuta",
+      "name": "St. Damian dari Molokai",
+      "officers": [
+        "Yudi Hartono",
+        "Reza Kurniawan",
+        "Sri Mulyani",
+        "Dimas Aji",
+        "Dewi Kusuma"
+      ]
+    },
+    {
+      "number": 45,
+      "code": "LING-045",
+      "wilayah_name": "St. Theresia dari Kalkuta",
+      "name": "St. Maksimilianus Kolbe",
+      "officers": [
+        "Rony Saputro",
+        "Adi Suwito",
+        "Kartika Utami",
+        "Hendra Liem",
+        "Astuti Putri"
+      ]
+    },
+    {
+      "number": 46,
+      "code": "LING-046",
+      "wilayah_name": "St. Ignatius Loyola",
+      "name": "St. Fransiskus Xaverius",
+      "officers": [
+        "Denny Kusuma",
+        "Aldi Wijaya",
+        "Melani Halim",
+        "Rio Mahendra",
+        "Susi Salim"
+      ]
+    },
+    {
+      "number": 47,
+      "code": "LING-047",
+      "wilayah_name": "St. Ignatius Loyola",
+      "name": "St. Aloysius Gonzaga",
+      "officers": [
+        "Melani Putri",
+        "Kevin Tan",
+        "Lusi Ongko",
+        "Hendro Wibowo",
+        "Hanny Haliman"
+      ]
+    },
+    {
+      "number": 48,
+      "code": "LING-048",
+      "wilayah_name": "St. Ignatius Loyola",
+      "name": "St. Stanislaus Kostka",
+      "officers": [
+        "Rio Mahendra",
+        "Ivan Chandra",
+        "Evelyn Tanoto",
+        "Denny Pratama",
+        "Lina Putri"
+      ]
+    },
+    {
+      "number": 49,
+      "code": "LING-049",
+      "wilayah_name": "St. Ignatius Loyola",
+      "name": "St. Petrus Kanisius",
+      "officers": [
+        "Hendro Wibowo",
+        "Calvin Santoso",
+        "Amanda Liem",
+        "Darmawan",
+        "Ratna Dewi"
+      ]
+    },
+    {
+      "number": 50,
+      "code": "LING-050",
+      "wilayah_name": "St. Ignatius Loyola",
+      "name": "St. Robertus Bellarminus",
+      "officers": [
+        "Amanda Salim",
+        "Daniel Gunawan",
+        "Melani Tan",
+        "Rio Saputra",
+        "Yenni Halim"
+      ]
+    },
+    {
+      "number": 51,
+      "code": "LING-051",
+      "wilayah_name": "St. Margaretha",
+      "name": "St. Sisilia",
+      "officers": [
+        "Rini Astuti",
+        "Dewi Kartika",
+        "Tuti Wulandari",
+        "Haryo Wicaksono",
+        "Ester Pangaribuan"
+      ]
+    },
+    {
+      "number": 52,
+      "code": "LING-052",
+      "wilayah_name": "St. Margaretha",
+      "name": "St. Lusia",
+      "officers": [
+        "Tuti Wulandari",
+        "Kartika Sari",
+        "Rini Puspita",
+        "Irwan Setiadi",
+        "Ratna Sari"
+      ]
+    },
+    {
+      "number": 53,
+      "code": "LING-053",
+      "wilayah_name": "St. Margaretha",
+      "name": "St. Agnes",
+      "officers": [
+        "Ester Pangaribuan",
+        "Tiur Simbolon",
+        "Melati Kusuma",
+        "Wahyu Pratama",
+        "Rina Sihombing"
+      ]
+    },
+    {
+      "number": 54,
+      "code": "LING-054",
+      "wilayah_name": "St. Agatha",
+      "name": "St. Felisitas",
+      "officers": [
+        "Ratna Sari",
+        "Putri Utami",
+        "Tuti Astuti",
+        "Irwan Gunawan",
+        "Rini Marlina"
+      ]
+    },
+    {
+      "number": 55,
+      "code": "LING-055",
+      "wilayah_name": "St. Agatha",
+      "name": "St. Perpetua",
+      "officers": [
+        "Melati Kusuma",
+        "Dewi Anggraeni",
+        "Ratna Kartika",
+        "Wahyu Saputra",
+        "Ester Sinaga"
+      ]
+    },
+    {
+      "number": 56,
+      "code": "LING-056",
+      "wilayah_name": "St. Agatha",
+      "name": "St. Apolonia",
+      "officers": [
+        "Wahyu Pratama",
+        "Sari Lestari",
+        "Melati Putri",
+        "Haryo Kusumo",
+        "Rini Handayani"
+      ]
+    },
+    {
+      "number": 57,
+      "code": "LING-057",
+      "wilayah_name": "St. Joseph",
+      "name": "St. Yusuf Pekerja",
+      "officers": [
+        "Bambang Irawan",
+        "Adi Purwanto",
+        "Yuliana Sari",
+        "Agung Nugroho",
+        "Natalia Sitepu"
+      ]
+    },
+    {
+      "number": 58,
+      "code": "LING-058",
+      "wilayah_name": "St. Joseph",
+      "name": "St. Matias",
+      "officers": [
+        "Agung Nugroho",
+        "Budi Susanto",
+        "Putri Anggraeni",
+        "Wahyu Hidayat",
+        "Sinta Dewi"
+      ]
+    },
+    {
+      "number": 59,
+      "code": "LING-059",
+      "wilayah_name": "St. Joseph",
+      "name": "St. Yudas Tadeus",
+      "officers": [
+        "Wahyu Hidayat",
+        "Eko Susilo",
+        "Lidya Sari",
+        "Bambang Widodo",
+        "Yulianti"
+      ]
+    },
+    {
+      "number": 60,
+      "code": "LING-060",
+      "wilayah_name": "St. Stefanus Martir",
+      "name": "St. Filipus Diakon",
+      "officers": [
+        "Agus Setiawan",
+        "Hendra Sembiring",
+        "Natalia Ginting",
+        "Hendra Wijaya",
+        "Putri Lestari"
+      ]
+    },
+    {
+      "number": 61,
+      "code": "LING-061",
+      "wilayah_name": "St. Stefanus Martir",
+      "name": "St. Polikarpus",
+      "officers": [
+        "Hendra Wijaya",
+        "Dwi Tarigan",
+        "Sinta Manullang",
+        "Agus Sembiring",
+        "Yuliana Raharjo"
+      ]
+    },
+    {
+      "number": 62,
+      "code": "LING-062",
+      "wilayah_name": "St. Stefanus Martir",
+      "name": "St. Klemens",
+      "officers": [
+        "Putri Anggraeni",
+        "Reza Ginting",
+        "Natalia Sitepu",
+        "Sugeng Raharjo",
+        "Lestari Sari"
+      ]
+    },
+    {
+      "number": 63,
+      "code": "LING-063",
+      "wilayah_name": "St. Anastasia",
+      "name": "St. Skolastika",
+      "officers": [
+        "Yulianti",
+        "Dewi Pratiwi",
+        "Sinta Dewi",
+        "Lidya Kurniasari",
+        "Indah Goretti"
+      ]
+    },
+    {
+      "number": 64,
+      "code": "LING-064",
+      "wilayah_name": "St. Anastasia",
+      "name": "St. Veronika",
+      "officers": [
+        "Sinta Dewi",
+        "Putri Rahayu",
+        "Yulianti Sari",
+        "Reza Mahesa",
+        "Wulandari"
+      ]
+    },
+    {
+      "number": 65,
+      "code": "LING-065",
+      "wilayah_name": "St. Anastasia",
+      "name": "St. Helena",
+      "officers": [
+        "Indah Lestari",
+        "Astuti Wulandari",
+        "Kartika Putri",
+        "Bagas Saputra",
+        "Sinta Pratiwi"
+      ]
+    },
+    {
+      "number": 66,
+      "code": "LING-066",
+      "wilayah_name": "St. Katarina Laboure",
+      "name": "St. Brigita",
+      "officers": [
+        "Wulandari",
+        "Sari Utami",
+        "Kartika Dewi",
+        "Reza Pratama",
+        "Yulianti Astuti"
+      ]
+    },
+    {
+      "number": 67,
+      "code": "LING-067",
+      "wilayah_name": "St. Katarina Laboure",
+      "name": "St. Odilia",
+      "officers": [
+        "Kartika Putri",
+        "Dewi Puspita",
+        "Wulandari Sari",
+        "Bagas Nugroho",
+        "Indah Sari"
+      ]
+    },
+    {
+      "number": 68,
+      "code": "LING-068",
+      "wilayah_name": "St. Katarina Laboure",
+      "name": "St. Hildegardis",
+      "officers": [
+        "Bagas Saputra",
+        "Rini Wulandari",
+        "Lidya Astuti",
+        "Budianto",
+        "Sinta Lestari"
+      ]
+    },
+    {
+      "number": 69,
+      "code": "LING-069",
+      "wilayah_name": "St. Simeon",
+      "name": "St. Simeon Tua",
+      "officers": [
+        "Kresna Murti",
+        "Made Suardana",
+        "Yuliana Latupeirissa",
+        "Ricky Manoppo",
+        "Rina Kusumawati"
+      ]
+    },
+    {
+      "number": 70,
+      "code": "LING-070",
+      "wilayah_name": "St. Simeon",
+      "name": "St. Marta",
+      "officers": [
+        "Yuliana Latupeirissa",
+        "Nani Patty",
+        "Rina Sihombing",
+        "Kresna Wijaya",
+        "Dwi Lestari"
+      ]
+    },
+    {
+      "number": 71,
+      "code": "LING-071",
+      "wilayah_name": "St. Simeon",
+      "name": "St. Lazarus",
+      "officers": [
+        "Ricky Manoppo",
+        "Eko Benu",
+        "Novita Simbolon",
+        "Frans Patty",
+        "Yuliana Tahapary"
+      ]
+    },
+    {
+      "number": 72,
+      "code": "LING-072",
+      "wilayah_name": "St. Hanna",
+      "name": "St. Maria dari Betania",
+      "officers": [
+        "Rina Sihombing",
+        "Kadek Ariani",
+        "Dwi Lestari",
+        "Rina Kusuma",
+        "Novita Hutabarat"
+      ]
+    },
+    {
+      "number": 73,
+      "code": "LING-073",
+      "wilayah_name": "St. Hanna",
+      "name": "St. Salome",
+      "officers": [
+        "Dwi Lestari",
+        "Putri Bria",
+        "Rina Manoppo",
+        "Ricky Tombokan",
+        "Yuliana Patty"
+      ]
+    },
+    {
+      "number": 74,
+      "code": "LING-074",
+      "wilayah_name": "St. Hanna",
+      "name": "St. Yohana",
+      "officers": [
+        "Novita Simbolon",
+        "Dewi Lalong",
+        "Rina Pratiwi",
+        "Kresna Pratama",
+        "Dwi Rahayu"
+      ]
+    },
+    {
+      "number": 75,
+      "code": "LING-075",
+      "wilayah_name": "St. Petrus Claver",
+      "name": "St. Nikolaus",
+      "officers": [
+        "Calvin Wijaya",
+        "Kevin Tanoto",
+        "Lina Tanoto",
+        "Arya Prakoso",
+        "Susi Liem"
+      ]
+    },
+    {
+      "number": 76,
+      "code": "LING-076",
+      "wilayah_name": "St. Petrus Claver",
+      "name": "St. Olga",
+      "officers": [
+        "Lina Tanoto",
+        "Fanny Ongko",
+        "Indah Tan",
+        "Calvin Santoso",
+        "Amanda Wijaya"
+      ]
+    },
+    {
+      "number": 77,
+      "code": "LING-077",
+      "wilayah_name": "St. Petrus Claver",
+      "name": "St. Vladimir",
+      "officers": [
+        "Arya Prakoso",
+        "Reno Chandra",
+        "Lina Wijaya",
+        "Hartono Liem",
+        "Susi Tan"
+      ]
+    },
+    {
+      "number": 78,
+      "code": "LING-078",
+      "wilayah_name": "St. Sirilus & Metodius",
+      "name": "St. Basilius Agung",
+      "officers": [
+        "Reno Pratama",
+        "Adi Gunawan",
+        "Indah Chandra",
+        "Hendra Tan",
+        "Lina Tanoto"
+      ]
+    },
+    {
+      "number": 79,
+      "code": "LING-079",
+      "wilayah_name": "St. Sirilus & Metodius",
+      "name": "St. Yohanes Krisostomus",
+      "officers": [
+        "Hendra Tan",
+        "Ivan Salim",
+        "Susi Liem",
+        "Hendra Gunawan",
+        "Fanny Putri"
+      ]
+    },
+    {
+      "number": 80,
+      "code": "LING-080",
+      "wilayah_name": "St. Sirilus & Metodius",
+      "name": "St. Atanasius",
+      "officers": [
+        "Hendra Gunawan",
+        "Budi Chandra",
+        "Yenni Wijaya",
+        "Adi Kusumo",
+        "Reno Saputra"
+      ]
+    },
+    {
+      "number": 81,
+      "code": "LING-081",
+      "wilayah_name": "St. Paskalis",
+      "name": "St. Paskalis Baylon",
+      "officers": [
+        "Dwi Atmoko",
+        "Bayu Prasetio",
+        "Rini Atmoko",
+        "Supriyanto",
+        "Ayu Lestari"
+      ]
+    },
+    {
+      "number": 82,
+      "code": "LING-082",
+      "wilayah_name": "St. Paskalis",
+      "name": "St. Isidorus",
+      "officers": [
+        "Supriyanto",
+        "Eko Waluyo",
+        "Dewi Mulyani",
+        "Eko Prasetio",
+        "Bayu Hermawan"
+      ]
+    },
+    {
+      "number": 83,
+      "code": "LING-083",
+      "wilayah_name": "St. Paskalis",
+      "name": "St. Yohanes Maria Vianney",
+      "officers": [
+        "Eko Prasetio",
+        "Adi Suwardi",
+        "Ayu Rahayu",
+        "Dwi Atmoko",
+        "Rini Sari"
+      ]
+    },
+    {
+      "number": 84,
+      "code": "LING-084",
+      "wilayah_name": "St. Karolus Borromeus",
+      "name": "St. Alfonsus Liguori",
+      "officers": [
+        "Budi Santoso",
+        "Raka Pratama",
+        "Ayu Lestari",
+        "Raka Wijaya",
+        "Dewi Gunarto"
+      ]
+    },
+    {
+      "number": 85,
+      "code": "LING-085",
+      "wilayah_name": "St. Karolus Borromeus",
+      "name": "St. Fransiskus de Sales",
+      "officers": [
+        "Ayu Lestari",
+        "Dewi Kartika",
+        "Rini Atmoko",
+        "Budi Pramono",
+        "Gunarto"
+      ]
+    },
+    {
+      "number": 86,
+      "code": "LING-086",
+      "wilayah_name": "St. Karolus Borromeus",
+      "name": "St. Yohanes Bosco",
+      "officers": [
+        "Raka Wijaya",
+        "Dimas Saputro",
+        "Ayu Pratiwi",
+        "Gunarto Wijaya",
+        "Eko Supriyanto"
+      ]
+    }
+  ],
+  "duplicate_counts": {
+    "hendra wijaya": 3,
+    "sri mulyani": 2,
+    "ayu lestari": 4,
+    "dimas pratama": 2,
+    "dedi iskandar": 2,
+    "budi santoso": 2,
+    "denny pratama": 2,
+    "amanda wijaya": 2,
+    "lina salim": 2,
+    "rio mahendra": 3,
+    "haryo wicaksono": 2,
+    "eko susilo": 2,
+    "rini puspita": 2,
+    "tuti astuti": 2,
+    "irwan setiadi": 2,
+    "wahyu saputra": 2,
+    "ratna kartika": 2,
+    "hendro wibowo": 3,
+    "sugeng raharjo": 2,
+    "bambang irawan": 2,
+    "natalia sitepu": 3,
+    "putri anggraeni": 3,
+    "sinta manullang": 2,
+    "lidya kurniasari": 2,
+    "sinta lestari": 2,
+    "reza mahesa": 2,
+    "bagas saputra": 3,
+    "kartika sari": 3,
+    "frans patty": 2,
+    "kresna murti": 2,
+    "yuliana latupeirissa": 3,
+    "rina manoppo": 2,
+    "rina kusumawati": 2,
+    "dwi lestari": 4,
+    "hartono liem": 2,
+    "lina wijaya": 2,
+    "arya prakoso": 3,
+    "adi kusumo": 2,
+    "yenni tan": 2,
+    "indah chandra": 2,
+    "hendra gunawan": 3,
+    "bayu hermawan": 2,
+    "supriyanto": 3,
+    "eko prasetio": 3,
+    "dwi atmoko": 3,
+    "gunarto wijaya": 2,
+    "budi pramono": 2,
+    "sinta dewi": 5,
+    "sri rahayu": 2,
+    "kartika putri": 3,
+    "hanny haliman": 2,
+    "hendra tan": 3,
+    "fanny ongko": 2,
+    "calvin wijaya": 2,
+    "bayu kristanto": 2,
+    "wulandari sari": 2,
+    "reza pratama": 2,
+    "putri rahayu": 2,
+    "eko wardoyo": 2,
+    "melati putri": 2,
+    "bagus saputra": 3,
+    "adi wibisono": 3,
+    "dewi anggraini": 2,
+    "sigit purnomo": 2,
+    "dian puspita": 2,
+    "teguh santoso": 2,
+    "ester pangaribuan": 3,
+    "haryo kusumo": 2,
+    "rini astuti": 2,
+    "tuti wulandari": 3,
+    "ratna ningsih": 4,
+    "rini marlina": 2,
+    "agung nugroho": 3,
+    "widyawati": 2,
+    "heri subagyo": 2,
+    "retno palupi": 2,
+    "lestari handayani": 2,
+    "lestari sari": 2,
+    "dewi puspita": 2,
+    "rudiyanto": 2,
+    "rini wulandari": 2,
+    "winarno": 2,
+    "ayu pratiwi": 2,
+    "ayu kusuma": 2,
+    "dewi kartika": 3,
+    "putri lestari": 2,
+    "arief budiman": 2,
+    "suryo utomo": 2,
+    "ratna sari": 3,
+    "dewi mulyani": 2,
+    "kartika dewi": 2,
+    "melani putri": 2,
+    "amanda salim": 2,
+    "yudi hartono": 2,
+    "sari lestari": 2,
+    "rony saputro": 2,
+    "calvin santoso": 2,
+    "melati kusuma": 2,
+    "wahyu pratama": 2,
+    "rina sihombing": 3,
+    "wahyu hidayat": 2,
+    "yulianti": 2,
+    "wulandari": 2,
+    "ricky manoppo": 2,
+    "novita simbolon": 2,
+    "lina tanoto": 3,
+    "susi liem": 2,
+    "rini atmoko": 2,
+    "raka wijaya": 2
+  }
+}
