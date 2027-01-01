@@ -81,7 +81,7 @@ class AuthAndRbacFoundationTest extends TestCase
         $this->assertAuthenticatedAs($user);
         $this->get('/dashboard')
             ->assertOk()
-            ->assertSee('Dashboard Sistem')
+            ->assertSee('Dashboard Paroki Santo Lusiano')
             ->assertSee('Umat');
 
         $this->assertDatabaseHas('audit_logs', [
