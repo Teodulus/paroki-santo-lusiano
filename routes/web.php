@@ -148,4 +148,74 @@ Route::middleware(['auth', 'permission:dashboard.access'])->group(function () {
 
     // Laporan Dasar
     Route::middleware('permission:territorial.view')->get('/dashboard/laporan', [\App\Http\Controllers\Admin\ReportController::class, 'index'])->name('admin.reports.index');
+
+    // === TAHAP 5: MODUL OPERASIONAL PAROKI ===
+    Route::prefix('dashboard/operasional')->name('admin.ops.')->group(function () {
+        // 1. Sakramen
+        Route::prefix('sakramen')->name('sacraments.')->group(function () {
+            Route::get('/', [\App\Http\Controllers\Admin\Ops\SacramentController::class, 'index'])->name('index');
+            Route::post('/', [\App\Http\Controllers\Admin\Ops\SacramentController::class, 'store'])->name('store');
+            Route::get('/{id}', [\App\Http\Controllers\Admin\Ops\SacramentController::class, 'show'])->name('show');
+            Route::post('/{id}/status', [\App\Http\Controllers\Admin\Ops\SacramentController::class, 'updateStatus'])->middleware('permission:sacrament.review')->name('status');
+            Route::post('/{id}/dokumen', [\App\Http\Controllers\Admin\Ops\SacramentController::class, 'uploadDocument'])->name('documents.upload');
+            Route::get('/dokumen/{docId}/unduh', [\App\Http\Controllers\Admin\Ops\SacramentController::class, 'downloadDocument'])->name('documents.download');
+        });
+
+        // 2. Jadwal Misa & Liturgi
+        Route::middleware('permission:mass_schedule.manage')->prefix('jadwal-misa')->name('mass.')->group(function () {
+            Route::get('/', [\App\Http\Controllers\Admin\Ops\MassScheduleController::class, 'index'])->name('index');
+            Route::post('/', [\App\Http\Controllers\Admin\Ops\MassScheduleController::class, 'store'])->name('store');
+            Route::post('/{id}/terbitkan', [\App\Http\Controllers\Admin\Ops\MassScheduleController::class, 'publish'])->middleware('permission:mass_schedule.verify')->name('publish');
+        });
+
+        // 3. Kegiatan & Pendaftaran
+        Route::prefix('kegiatan')->name('activities.')->group(function () {
+            Route::get('/', [\App\Http\Controllers\Admin\Ops\ActivityController::class, 'index'])->name('index');
+            Route::post('/', [\App\Http\Controllers\Admin\Ops\ActivityController::class, 'store'])->middleware('permission:activity.manage')->name('store');
+            Route::post('/{id}/daftar', [\App\Http\Controllers\Admin\Ops\ActivityController::class, 'register'])->name('register');
+            Route::post('/presensi/{registrationId}', [\App\Http\Controllers\Admin\Ops\ActivityController::class, 'checkIn'])->middleware('permission:activity.manage')->name('checkin');
+        });
+
+        // 4. Organisasi Kategorial
+        Route::middleware('permission:organization.manage')->prefix('organisasi')->name('organizations.')->group(function () {
+            Route::get('/', [\App\Http\Controllers\Admin\Ops\OrganizationController::class, 'index'])->name('index');
+            Route::get('/{id}', [\App\Http\Controllers\Admin\Ops\OrganizationController::class, 'show'])->name('show');
+            Route::post('/{id}/anggota', [\App\Http\Controllers\Admin\Ops\OrganizationController::class, 'addMember'])->name('members.add');
+        });
+
+        // 5. Keuangan DKP (tertutup bagi non-DKP)
+        Route::middleware('permission:finance.view')->prefix('keuangan')->name('finance.')->group(function () {
+            Route::get('/', [\App\Http\Controllers\Admin\Ops\FinanceController::class, 'index'])->name('index');
+            Route::post('/akun', [\App\Http\Controllers\Admin\Ops\FinanceController::class, 'storeAccount'])->middleware('permission:finance.create')->name('accounts.store');
+            Route::post('/kategori', [\App\Http\Controllers\Admin\Ops\FinanceController::class, 'storeCategory'])->middleware('permission:finance.create')->name('categories.store');
+            Route::post('/transaksi', [\App\Http\Controllers\Admin\Ops\FinanceController::class, 'storeTransaction'])->middleware('permission:finance.create')->name('transactions.store');
+            Route::post('/transaksi/{id}/setujui', [\App\Http\Controllers\Admin\Ops\FinanceController::class, 'approve'])->middleware('permission:finance.approve')->name('transactions.approve');
+            Route::post('/transaksi/{id}/reversal', [\App\Http\Controllers\Admin\Ops\FinanceController::class, 'reverse'])->middleware('permission:finance.approve')->name('transactions.reverse');
+        });
+
+        // 6. Berita & Pengumuman (CMS dengan SoD)
+        Route::prefix('berita')->name('news.')->group(function () {
+            Route::get('/', [\App\Http\Controllers\Admin\Ops\NewsController::class, 'index'])->middleware('permission:news.create')->name('index');
+            Route::post('/', [\App\Http\Controllers\Admin\Ops\NewsController::class, 'store'])->middleware('permission:news.create')->name('store');
+            Route::post('/{id}/review', [\App\Http\Controllers\Admin\Ops\NewsController::class, 'submitReview'])->middleware('permission:news.review')->name('review');
+            Route::post('/{id}/terbitkan', [\App\Http\Controllers\Admin\Ops\NewsController::class, 'publish'])->middleware('permission:news.publish')->name('publish');
+        });
+
+        // 7. Warta Paroki
+        Route::middleware('permission:warta.manage')->prefix('warta')->name('warta.')->group(function () {
+            Route::get('/', [\App\Http\Controllers\Admin\Ops\WartaController::class, 'index'])->name('index');
+            Route::post('/', [\App\Http\Controllers\Admin\Ops\WartaController::class, 'store'])->name('store');
+            Route::post('/{id}/terbitkan', [\App\Http\Controllers\Admin\Ops\WartaController::class, 'publish'])->name('publish');
+        });
+
+        // 8. Notifikasi Internal
+        Route::prefix('notifikasi')->name('notifications.')->group(function () {
+            Route::get('/', [\App\Http\Controllers\Admin\Ops\NotificationController::class, 'index'])->name('index');
+            Route::post('/baca-semua', [\App\Http\Controllers\Admin\Ops\NotificationController::class, 'markAllRead'])->name('read_all');
+            Route::post('/{id}/baca', [\App\Http\Controllers\Admin\Ops\NotificationController::class, 'markRead'])->name('read');
+        });
+
+        // 9. Laporan Operasional
+        Route::middleware('permission:report.view')->get('/laporan', [\App\Http\Controllers\Admin\Ops\OperationalReportController::class, 'index'])->name('reports.index');
+    });
 });
