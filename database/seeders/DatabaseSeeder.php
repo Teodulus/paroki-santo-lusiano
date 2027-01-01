@@ -18,6 +18,7 @@ class DatabaseSeeder extends Seeder
             PersonSeeder::class,
             WilayahAppointmentSeeder::class,
             LingkunganAppointmentSeeder::class,
+            OperationalReferenceSeeder::class,
         ]);
     }
 }
